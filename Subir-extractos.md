@@ -1,0 +1,24 @@
+## ¿Desde qué fecha debo subir extractos?
+Ahora podrás saber fácilmente la fecha desde la cual descargar los extractos del banco, para cargarlos en el aplicativo de Recaudo.
+
+Para ello ingresa a **Extractos**, allí verás relacionados todos los extractos que has cargado en el colegio.
+
+![image](https://user-images.githubusercontent.com/54595409/70076540-fc61c900-15cc-11ea-8b88-518948e7cc4f.png)
+
+Ingresa a **Calendario**, para ver los días en los que se han realizado movimientos.
+- Los días que tengan ![image](https://user-images.githubusercontent.com/54595409/70075167-341b4180-15ca-11ea-820f-074ea881d412.png), corresponden a movimientos realizados en horario normal.
+- Los días que tengan ![image](https://user-images.githubusercontent.com/54595409/70075234-57de8780-15ca-11ea-85d1-6a224c0c7ef7.png), corresponden a movimientos realizados en horarios extendidos.
+
+Cada día muestra la cantidad de movimientos realizados en horario normal y extendido.
+
+![extractosVerDiasMovimientos](https://user-images.githubusercontent.com/54595409/70074632-1699a800-15c9-11ea-9efa-538cae2acc56.png)
+
+![extractosVerDiasMovimientosCantidad](https://user-images.githubusercontent.com/54595409/70074671-29ac7800-15c9-11ea-907d-c9122745633f.png)
+
+Ten en cuenta el último día con movimientos del calendario, para saber desde que día debes descargar el extracto del banco (será el siguiente día, al último día con movimientos).
+
+Para cargar tus extractos, selecciona el archivo que descargaste del banco y haz click en **guardar**, verás la información del extracto con sus respectivos movimientos.
+
+![extractosCargar](https://user-images.githubusercontent.com/54595409/70074722-4779dd00-15c9-11ea-9c6a-c6aa7033047f.png)
+
+![extractosMovimientos](https://user-images.githubusercontent.com/54595409/70074734-51034500-15c9-11ea-813d-6db2348d3ffc.png)
