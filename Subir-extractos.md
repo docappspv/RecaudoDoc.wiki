@@ -17,6 +17,8 @@ Cada día muestra la cantidad de movimientos realizados en horario normal y exte
 
 Ten en cuenta el último día con movimientos del calendario, para saber desde que día debes descargar el extracto del banco (será el siguiente día, al último día con movimientos).
 
+## Cargar extractos
+
 Para cargar tus extractos, selecciona el archivo que descargaste del banco y haz click en **guardar**, verás la información del extracto con sus respectivos movimientos.
 
 ![extractosCargar](https://user-images.githubusercontent.com/54595409/70074722-4779dd00-15c9-11ea-9c6a-c6aa7033047f.png)
