@@ -32,3 +32,11 @@ Se generará una confirmación del total de movimientos cargados y el total de m
 Cada movimiento cruzado, cambiará su estado a **"OK"**
 
 ![image](https://user-images.githubusercontent.com/58488533/70149151-84031280-1675-11ea-9b2f-da5d2ae3700b.png)
+
+Haga click en el botón ![image](https://user-images.githubusercontent.com/58488533/70151927-448af500-167a-11ea-827a-e73834c15bfc.png), para ver el detalle del recibo del movimiento indicado.
+
+![image](https://user-images.githubusercontent.com/58488533/70152007-6a17fe80-167a-11ea-80bc-312c3fc2807c.png)
+
+Los recibos correspondientes a los movimientos de un extracto, son marcados como pagados automáticamente al cargar el extracto con la fecha en que se cargó este.
+
+![image](https://user-images.githubusercontent.com/58488533/70152555-6fc21400-167b-11ea-9a27-8b7cf35f83d6.png)
