@@ -29,4 +29,6 @@ Se generará una confirmación del total de movimientos cargados y el total de m
 
 ![image](https://user-images.githubusercontent.com/58488533/70147599-9a5b9f00-1672-11ea-8a18-d85a91664b6a.png)
 
-![extractosMovimientos](https://user-images.githubusercontent.com/54595409/70074734-51034500-15c9-11ea-813d-6db2348d3ffc.png)
+Cada movimiento cruzado, cambiará su estado a **"OK"**
+
+![image](https://user-images.githubusercontent.com/58488533/70149151-84031280-1675-11ea-9b2f-da5d2ae3700b.png)
