@@ -37,6 +37,6 @@ Haga click en el botón ![image](https://user-images.githubusercontent.com/58488
 
 ![image](https://user-images.githubusercontent.com/58488533/70152007-6a17fe80-167a-11ea-80bc-312c3fc2807c.png)
 
-Los recibos correspondientes a los movimientos de un extracto, son marcados como pagados automáticamente al cargar el extracto con la fecha en que se cargó este.
+Los recibos correspondientes a los movimientos de un extracto son marcados como pagados automáticamente, con la fecha en que se cargó el extracto.
 
 ![image](https://user-images.githubusercontent.com/58488533/70152555-6fc21400-167b-11ea-9a27-8b7cf35f83d6.png)
