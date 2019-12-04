@@ -1,6 +1,6 @@
 Busque un estudiante al cual requiera marcar un recibo como pago (para buscar a un estudiante, diríjase en el menú a **Buscar un estudiante**).
 
-Puede marcar un recibo como pago, ingresando en el campo **Fecha Pago** la fecha en la cual se realizó el pago del recibo 
+Puede marcar un recibo como pago, ingresando la fecha en la cual se realizó el pago del recibo, en el campo **Fecha Pago**. 
 
 ![image](https://user-images.githubusercontent.com/58488533/70180047-41f5c300-16ad-11ea-933e-06f931f19f96.png)
 
