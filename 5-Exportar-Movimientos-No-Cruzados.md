@@ -1,4 +1,5 @@
-Para exportar los movimientos no cruzados al cargar un extracto, ingrese a **Extractos** en el menú principal. Seguido haga click en el botón ![image](https://user-images.githubusercontent.com/58488533/70160147-04cb0a00-1688-11ea-8e63-aa5afb718fa4.png) correspondiente al extracto requerido.
+Para exportar los movimientos no cruzados al cargar un extracto, ingrese a **Extractos** en el menú principal. 
+Seguido haga click en el botón ![image](https://user-images.githubusercontent.com/58488533/70160147-04cb0a00-1688-11ea-8e63-aa5afb718fa4.png) correspondiente al extracto requerido.
 
 ![image](https://user-images.githubusercontent.com/58488533/70155067-95511c80-167f-11ea-8706-d5f6dc5b3951.png)
 
