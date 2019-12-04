@@ -5,7 +5,7 @@ Seguido haga click en el botón ![image](https://user-images.githubusercontent.c
 
 Especifique el año y los meses desde y hasta para los cuales desea generar el informe  de **Estado de Cartera**. Seguido haga click en el botón **Aceptar**.
 
-![image](https://user-images.githubusercontent.com/58488533/70172130-14ede400-169e-11ea-8180-0ee4ef2ea6c0.png)
+![image](https://user-images.githubusercontent.com/58488533/70182607-27721880-16b2-11ea-8b4c-af1689469d23.png)
 
 Seguido haga click en el botón ![image](https://user-images.githubusercontent.com/58488533/70177109-c0e7fd00-16a7-11ea-9b80-ca5df4956370.png), para exportar el informe. 
 
