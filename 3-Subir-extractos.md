@@ -40,3 +40,7 @@ Haga click en el botón ![image](https://user-images.githubusercontent.com/58488
 Los recibos correspondientes a los movimientos de un extracto son marcados como pagados automáticamente, con la fecha en que se cargó el extracto.
 
 ![image](https://user-images.githubusercontent.com/58488533/70152555-6fc21400-167b-11ea-9a27-8b7cf35f83d6.png)
+
+Al ingresar a la matrícula de los estudiantes, se verán reflejado en los recibos las fechas de pago correspondiente a los movimientos de los extractos cargados.
+
+![image](https://user-images.githubusercontent.com/58488533/70179021-44571d80-16ab-11ea-81f7-da1c466672d2.png) 
