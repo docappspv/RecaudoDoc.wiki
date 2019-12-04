@@ -23,4 +23,10 @@ Para cargar tus extractos, selecciona el archivo que descargaste del banco y haz
 
 ![extractosCargar](https://user-images.githubusercontent.com/54595409/70074722-4779dd00-15c9-11ea-9c6a-c6aa7033047f.png)
 
+Se generará una confirmación del total de movimientos cargados y el total de movimientos cruzados. Al cerrar esta confirmación, verás la información y movimientos del extracto.
+
+![image](https://user-images.githubusercontent.com/58488533/70147038-79467e80-1671-11ea-8e8f-d922df5d49a3.png)
+
+![image](https://user-images.githubusercontent.com/58488533/70147599-9a5b9f00-1672-11ea-8a18-d85a91664b6a.png)
+
 ![extractosMovimientos](https://user-images.githubusercontent.com/54595409/70074734-51034500-15c9-11ea-813d-6db2348d3ffc.png)
