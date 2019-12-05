@@ -8,4 +8,4 @@ Seguido de buscar al estudiante (para buscar a un estudiante, diríjase en el me
 
 Ingrese en el campo **Débito** (correspondiente a un **Tipo Concepto** requerido), el valor a cambiar, seguido haga click en **Guardar**.
 
-![image](https://user-images.githubusercontent.com/58488533/70253025-6787d880-1750-11ea-8cc6-9a0af0fc0eb7.png)
+![image](https://user-images.githubusercontent.com/58488533/70253162-b170be80-1750-11ea-9e7b-8f42683e039f.png)
