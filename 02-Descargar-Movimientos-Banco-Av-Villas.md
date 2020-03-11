@@ -7,7 +7,7 @@ Diligencie los campos de **Tipo Producto**, **Nombre Producto**, las **fechas** 
 
 ![imagen](https://user-images.githubusercontent.com/58488533/76433557-7949cf00-6382-11ea-86a0-1096d8d9f6e7.png)
 
-Verá una confirmación de la creación del archivo solicitado, en ésta se especificará que el archivo se encuentra para ser descargado en la funcionalidad de **Descarga de Archivos**.
+El archivo será generado después de unos minutos, al ser generado verá una confirmación de la creación del archivo solicitado, en ésta se especificará que el archivo se encuentra para ser descargado en la funcionalidad de **Descarga de Archivos**.
 
 ![imagen](https://user-images.githubusercontent.com/58488533/76433665-9ed6d880-6382-11ea-90cd-f6ae1590adf4.png)
 
