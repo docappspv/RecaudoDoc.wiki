@@ -9,3 +9,5 @@ En la pestaña de **Facturación** seleccione en **Mes**, el mes el cual va a cr
 ![image](https://user-images.githubusercontent.com/58488533/96924309-17a12580-1478-11eb-919e-e860e5c3d4e9.png)
 
 ![image](https://user-images.githubusercontent.com/58488533/96924541-68b11980-1478-11eb-965c-b0f8489dc3e7.png)
+
+Haga click en el botón **Enviar Facturas Dian**, para enviar las facturas pendientes a la DIAN y seguido en el botón **Enviar Pdf Facturas Dian**, para enviar los pdf de facturas faltantes a la DIAN. 
