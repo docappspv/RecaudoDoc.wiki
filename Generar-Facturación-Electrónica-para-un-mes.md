@@ -1,0 +1,11 @@
+Para generar la Facturación Electrónica de un mes, haga click en la sección **General** que se encuentra en el menú izquierdo, seguido en **Panel de Control**
+
+![image](https://user-images.githubusercontent.com/58488533/96920587-f68a0600-1472-11eb-99bf-968671b37837.png)
+
+En la pestaña de **Facturación** seleccione en **Mes**, el mes el cual va a crear la facturación y en **Tipo Recibo** *Factura*. Seguido haga click en el botón **Generar Facturación**
+
+![image](https://user-images.githubusercontent.com/58488533/96923659-39e67380-1477-11eb-9415-fea6f15ee977.png)
+
+![image](https://user-images.githubusercontent.com/58488533/96924309-17a12580-1478-11eb-919e-e860e5c3d4e9.png)
+
+![image](https://user-images.githubusercontent.com/58488533/96924541-68b11980-1478-11eb-965c-b0f8489dc3e7.png)
