@@ -12,4 +12,7 @@ En la pestaña de **Facturación** seleccione en **Mes**, el mes el cual va a cr
 
 Haga click en el botón **Enviar Facturas Dian**, para enviar las facturas pendientes a la DIAN y seguido en el botón **Enviar Pdf Facturas Dian**, para enviar los pdf de facturas faltantes a la DIAN. 
 
-Al terminar de enviar las facturas del mes a la DIAN, haga click en el botón de **Arreglar facturas con recibo**, (esta función sirve para cuando han sido creados los recibos antes de las facturas, poder eliminar los recibos y en caso de tener fecha de pago asignarlo a la factura correspondiente).
+Al terminar de enviar las facturas del mes a la DIAN, haga click en el botón de **Arreglar facturas con recibo**, (esta función sirve para cuando han sido creados los recibos antes de las facturas, poder eliminar los recibos y en caso de tener fecha de pago asignarlo a la factura 
+correspondiente).
+
+![image](https://user-images.githubusercontent.com/58488533/98127804-1b27aa00-1e85-11eb-959c-2a545892a0f5.png)
