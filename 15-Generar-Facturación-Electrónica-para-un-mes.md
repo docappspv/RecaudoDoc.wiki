@@ -15,4 +15,4 @@ Haga click en el botón **Enviar Facturas Dian**, para enviar las facturas pendi
 Al terminar de enviar las facturas del mes a la DIAN, haga click en el botón de **Arreglar facturas con recibo**, (esta función sirve para cuando han sido creados los recibos antes de las facturas, poder eliminar los recibos y en caso de tener fecha de pago asignarlo a la factura 
 correspondiente).
 
-![image](https://user-images.githubusercontent.com/58488533/98127804-1b27aa00-1e85-11eb-959c-2a545892a0f5.png)
+![image](https://user-images.githubusercontent.com/58488533/98127949-4a3e1b80-1e85-11eb-9ef2-3ac489364ad9.png)
