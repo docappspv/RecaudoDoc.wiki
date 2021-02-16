@@ -3,3 +3,17 @@
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/02-Buscar-un-estudiante">Buscar un estudiante</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/03-Subir-extractos">Subir extractos</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/04-Conciliaci%C3%B3n-de-extractos">Conciliación de extractos</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/05-Exportar-Movimientos-No-Cruzados">Exportar Movimientos No Cruzados</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/06-Generar-abonos-o-pagos-adelantados">Generar abonos o pagos adelantados</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/07-Generar-abonos-por-mes">Generar abonos por mes</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/08-Informes-Estado-de-Cartera">Informes Estado de Cartera</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/11-Recaudo-Colegios-con-C%C3%B3digo-de-Barras">Recaudo Colegios con Código de Barras</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/12.-Retirar-Estudiantes-del-Aplicativo-de-Recaudo">Retirar Estudiantes del Aplicativo de Recaudo</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/15-Subir-Base-de-datos-a-Centro-de-Pagos-Virtual-Banco-AvVillas">Subir Base de datos a Centro de Pagos Virtual Banco AvVillas</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/16-Descargar-Movimientos-Banco-Av-Villas">Descargar Movimientos Banco Av Villas</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/17-Subir-extracto-de-movimientos-PSE-AVVillas">Cambiar Valores de los Cobros</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/13-Cambiar-Valores-de-los-Cobros">Subir extracto de movimientos PSE AVVillas</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/18-Generar-Facturaci%C3%B3n-Electr%C3%B3nica-para-un-mes">Generar Facturación Electrónica para un mes</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/19-Generar-Factura-Electr%C3%B3nica-a-un-estudiante">Generar Factura Electrónica a un estudiante</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/20-Anular-un-Factura">Anular un Factura</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/21-Revisar-Facturaci%C3%B3n">Revisar Facturación</a><br>
