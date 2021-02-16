@@ -8,7 +8,7 @@
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Generar-abonos-por-mes">07-Generar abonos por mes</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Marcar-manualmente-un-recibo-pago">08-Marcar manualmente un recibo pago</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Informes-Estado-de-Cartera">09-Informes Estado de Cartera</a><br>
-<a href="https://github.com/docappspv/RecaudoDoc/wiki/10-Informes-Estado-de-Cuenta">10-Informes Estado de Cuenta</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/Informes-Estado-de-Cuenta">10-Informes Estado de Cuenta</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Recaudo-Colegios-con-C%C3%B3digo-de-Barras">11-Recaudo Colegios con Código de Barras</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Retirar-Estudiantes-del-Aplicativo-de-Recaudo">12-Retirar Estudiantes del Aplicativo de Recaudo</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Cambiar-Valores-de-los-Cobros">13-Cambiar Valores de los Cobros</a><br>
