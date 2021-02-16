@@ -16,7 +16,7 @@ Al final de la información presentada, haga click en el botón **Exportar**
 
 ![image](https://user-images.githubusercontent.com/58488533/108088702-c4ff0100-7046-11eb-8c0f-cc822bf99aa4.png)
 
-Seleccione el formato en el cual se descargará los movimientos del extracto -**Excel separado por comas (CSV)**-
+Seleccione el formato en el cual se descargará los movimientos del extracto -**Excel separado por comas (CSV)**- seguido haga click en el botón **Descargar**
 
 ![image](https://user-images.githubusercontent.com/58488533/108088896-fbd51700-7046-11eb-8d10-986943e23ebe.png)
 
