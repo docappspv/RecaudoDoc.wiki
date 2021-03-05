@@ -13,7 +13,7 @@
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Retirar-Estudiantes-del-Aplicativo-de-Recaudo">Retirar Estudiantes del Aplicativo de Recaudo</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Cambiar-Valores-de-los-Cobros">Cambiar Valores de los Cobros</a><br>
 <p><b>Revisiones</b></p>
-<a href="https://github.com/docappspv/RecaudoDoc/wiki/Revisi%C3%B3n:-Recaudo-en-Periodo">Revisión: Recaudo en Periodo</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/Revisi%C3%B3n:-Recaudo-en-Periodo">Revisión: Recaudo en Periodo</a><br><br>
 <p><b>PSE</b></p>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Descargar-Movimientos-Banco-Caja-Social">Descargar Movimientos Banco Caja Social</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Subir-Base-de-datos-a-Centro-de-Pagos-Virtual-Banco-AvVillas">Subir Base de datos a Centro de Pagos Virtual Banco AvVillas</a><br>
