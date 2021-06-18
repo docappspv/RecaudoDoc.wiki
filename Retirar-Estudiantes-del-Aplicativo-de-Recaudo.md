@@ -1,6 +1,7 @@
 Para visualizar un listado de los estudiantes Retirados, en **Buscar Matrículas** puede seleccionar en el campo Filtro, la opción **Retirados**
 
 ![image](https://user-images.githubusercontent.com/58488533/98684057-bd3b0c80-2333-11eb-895c-01c44ef99ac3.png)
+
 Para retirar a un estudiante, haga click en **Buscar Matrículas** en el menú principal, para buscar un estudiante.
 
 ![image](https://user-images.githubusercontent.com/58488533/98682395-dfcc2600-2331-11eb-8381-d0b072f7772d.png)
