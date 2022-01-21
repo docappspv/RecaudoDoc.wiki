@@ -1,4 +1,4 @@
-Para revisar los pagos realizados en el , ingrese a **Revisiones** en el menú principal.
+Para revisar los pagos realizados, ingrese a **Revisiones** en el menú principal.
 
 ![image](https://user-images.githubusercontent.com/58488533/108068270-dd175600-702f-11eb-98c6-d2829e72e093.png)
 
