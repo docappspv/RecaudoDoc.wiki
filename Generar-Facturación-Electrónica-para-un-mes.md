@@ -2,6 +2,10 @@ Para generar la Facturación Electrónica de un mes, haga click en la sección *
 
 ![image](https://user-images.githubusercontent.com/58488533/96920587-f68a0600-1472-11eb-99bf-968671b37837.png)
 
+Para generar la facturación de las matrículas, haga click en el botón de **Convertir Recibos Matrícula En Factura**
+
+Para generar las facturas de las matrículas pagadas, mantenga la configuración establecida, tenga en cuenta que: **Tipo de Recibo**, indica el tipo de recibo el cual requiere convertir a facturas (ReciboMatricula, ReciboGuias, ReciboSalida, etc,.). **Mes**, Automático* hace referencia al mes de enero (matrículas), *Actual* corresponde al mes seleccionado en el *Panel de Control*. **Tipo de Pago**, *Cualquiera* se generará la facturación de todas los recibos pagos, independientemente el medio por el cual se haya pagado (Banco, PSE, Efectivo)
+
 En la pestaña de **Facturación** seleccione en **Mes**, el mes el cual va a crear la facturación y en **Tipo Recibo** *Factura*. Seguido haga click en el botón **Generar Facturación**
 
 ![image](https://user-images.githubusercontent.com/58488533/96923659-39e67380-1477-11eb-9415-fea6f15ee977.png)
