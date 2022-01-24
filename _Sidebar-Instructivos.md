@@ -10,7 +10,9 @@
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Informes-Estado-de-Cartera">Informes Estado de Cartera</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Informes-Estado-de-Cuenta">Informes Estado de Cuenta</a><br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Recaudo-Colegios-con-C%C3%B3digo-de-Barras">Recaudo Colegios con Código de Barras</a><br>
-<a href="https://github.com/docappspv/RecaudoDoc/wiki/Retirar-Estudiantes-del-Aplicativo-de-Recaudo">Retirar Estudiantes del Aplicativo de Recaudo</a><br>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/Retirar-Estudiantes-del-Aplicativo-de-Recaudo">Retirar Estudiantes del Aplicativo de Recaudo</a>
+<a href="https://github.com/docappspv/RecaudoDoc/wiki/Inscribir-un-servicio-a-un-estudiante">Inscribir un servicio en la matrícula de un estudiante</a>
+<br>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Cambiar-Valores-de-los-Cobros">Cambiar Valores de los Cobros</a><br>
 <p><b>Revisiones</b></p>
 <a href="https://github.com/docappspv/RecaudoDoc/wiki/Revisi%C3%B3n:-Recaudo-en-Periodo">Revisión: Recaudo en Periodo</a><br><br>
