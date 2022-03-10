@@ -14,7 +14,7 @@ Seleccione la revisión **Facturas NO enviadas a DIAN** y el rango de fechas, en
 
 ![image](https://user-images.githubusercontent.com/58488533/157701917-e0874024-8430-40c0-bfb7-2e866a9fb601.png)
 
-En el campo de **Error** se encuentra registrado el motivo del por que no pudo ser enviada una factura (por falta de la información total o parcial del responsable de pago, por algún fallo en la trasmisión de la factura a la DIAN. Si existe un registro de una factura sin enviar y sin información en el campo error, diríjase al panel de control -General, Panel del control del menú principal- y haga click en el botón **Enviar Facturas Dian**).
+En el campo de **Error** se encuentra registrado el motivo por el cual no pudo ser enviada una factura (por falta de la información total o parcial del responsable de pago, algún fallo en la trasmisión de la factura a la DIAN). <br>Si existe un registro de una factura sin enviar y sin información en el campo error, diríjase al panel de control -General, Panel del control del menú principal- y haga click en el botón **Enviar Facturas Dian**.
 
 ![image](https://user-images.githubusercontent.com/58488533/157708770-f72dd97b-e6ff-473f-856a-f9382efa81ca.png)
 
@@ -24,6 +24,6 @@ Puede descargar la información en un archivo Excel haciendo click en el botón 
 
 ![image](https://user-images.githubusercontent.com/58488533/108071590-e73b5380-7033-11eb-9442-4c7fb43dd68c.png)
 
-En esta revisión, encontrará el valor total de la facturación -En el rango de fechas seleccionado-, así como el valor de las notas a crédito -en caso de existir- y el total de los descuentos aplicados en las facturas.
+En la revisión de **Facturación DIAN**, encontrará el valor total de la facturación -En el rango de fechas seleccionado-, así como el valor de las notas a crédito -en caso de existir- y el total de los descuentos aplicados en las facturas.
 
 ![image](https://user-images.githubusercontent.com/58488533/108072004-5f097e00-7034-11eb-9ac6-5ad494599658.png)
