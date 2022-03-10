@@ -14,7 +14,7 @@ Seleccione la revisión **Facturas NO enviadas a DIAN** y el rango de fechas, en
 
 ![image](https://user-images.githubusercontent.com/58488533/157701917-e0874024-8430-40c0-bfb7-2e866a9fb601.png)
 
-En el campo de **Error** se encuentra registrado el motivo por el cual no pudo ser enviada una factura (por falta de la información total o parcial del responsable de pago, algún fallo en la trasmisión de la factura a la DIAN). <br>Si existe un registro de una factura sin enviar y sin información en el campo error, diríjase al panel de control -General, Panel del control del menú principal- y haga click en el botón **Enviar Facturas Dian**.
+En el campo de **Error** se encuentra registrado el motivo por el cual no pudo ser enviada una factura, por falta de la información total o parcial del responsable de pago o algún fallo en la trasmisión de la factura a la DIAN. Por favor espere 10 minutos y vuelva a enviar las facturas, en caso que no puedan ser enviadas, por favor comuníquese con *Soporte VPS*. <br>Si existe un registro de una factura sin enviar y sin información en el campo error, diríjase al panel de control -General, Panel del control del menú principal- y haga click en el botón **Enviar Facturas Dian**.
 
 ![image](https://user-images.githubusercontent.com/58488533/157708770-f72dd97b-e6ff-473f-856a-f9382efa81ca.png)
 
