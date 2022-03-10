@@ -6,9 +6,16 @@ Para generar la facturación de las matrículas, haga click en el botón de **Co
 
 ![image](https://user-images.githubusercontent.com/58488533/157668249-55f13f2d-cd90-410a-b77a-17a95b2dcef3.png)
 
-Para generar las facturas de las matrículas pagadas, mantenga la configuración establecida, tenga en cuenta que: **Tipo de Recibo**, indica el tipo de recibo el cual requiere convertir a facturas (ReciboMatricula, AbonoMatricula, ReciboGuias, ReciboSalida, etc,.). **Mes**, *Automático* hace referencia al mes de enero (matrículas), *Actual* corresponde al mes seleccionado en el *Panel de Control*. **Tipo de Pago**, *Cualquiera* se generará la facturación de todas los recibos pagos, independientemente el medio por el cual se haya pagado (Banco, PSE, Efectivo). **Recibos**, *Sólo Pagos*, generará facturación únicamente los recibos que registran pago, *Todos* generará facturación de todos los recibos del mes independientemente si tienen o no fecha de pago registrada.
+Para generar las facturas de las matrículas pagadas, conserve la configuración establecida, tenga en cuenta que: <br>
+**Tipo de Recibo**, indica el tipo de recibo el cual requiere convertir a facturas (ReciboMatricula, AbonoMatricula, ReciboGuias, ReciboSalida, etc,.).<br> **Mes**, *Automático* hace referencia al mes de enero (matrículas), *Actual* corresponde al mes seleccionado en el *Panel de Control*.<br>
+**Tipo de Pago**, *Cualquiera* se generará la facturación de todas los recibos pagos, independientemente el medio por el cual se haya pagado (Banco, PSE, Efectivo). <br>
+**Recibos**, *Sólo Pagos*, generará facturación únicamente los recibos que registran pago, *Todos* generará facturación de todos los recibos del mes independientemente si tienen o no fecha de pago registrada.
 
 ![image](https://user-images.githubusercontent.com/58488533/157668379-8886962f-2445-4d2a-a188-708607ac4403.png)
+
+Se mostrará la cantidad de recibos convertidos en facturas.
+
+![image](https://user-images.githubusercontent.com/58488533/157672698-31f4ac56-bf02-43e7-8287-00b9bf247dec.png)
 
 En la pestaña de **Facturación** seleccione en **Mes**, el mes el cual va a crear la facturación y en **Tipo Recibo** *Factura*. Seguido haga click en el botón **Generar Facturación**
 
