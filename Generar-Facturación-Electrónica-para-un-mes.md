@@ -16,7 +16,11 @@ Haga click en el botón de **Aceptar**, se mostrará la cantidad de recibos conv
 
 ![image](https://user-images.githubusercontent.com/58488533/157672698-31f4ac56-bf02-43e7-8287-00b9bf247dec.png)
 
-Para generar la facturación de pensiones, seleccione en **Mes**, el mes el cual va a crear la facturación y en **Tipo Recibo** *Factura*, seguido haga click en el botón **Generar Facturación**
+Para generar la facturación de los recibos de pensión que registren pago, haga click en el botón **Convertir Recibos Pagos en Factura**, conserve la configuración establecida y haga click en **Aceptar**.
+
+![image](https://user-images.githubusercontent.com/58488533/157936797-f57f49c2-6aed-4481-b704-388bf1db721d.png)
+
+Para generar la facturación de pensiones (por causación) seleccione en **Mes**, el mes el cual va a crear la facturación y en **Tipo Recibo** *Factura*, seguido haga click en el botón **Generar Facturación**
 
 ![image](https://user-images.githubusercontent.com/58488533/96923659-39e67380-1477-11eb-9415-fea6f15ee977.png)
 
