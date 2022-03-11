@@ -30,6 +30,8 @@ Para generar la facturación de pensiones (por causación) seleccione en **Mes**
 
 Haga click en el botón **Enviar Facturas Dian**, para enviar las facturas pendientes a la DIAN y seguido en el botón **Enviar Pdf Facturas Dian**, para enviar los pdf de facturas faltantes a la DIAN. 
 
+![image](https://user-images.githubusercontent.com/58488533/157937376-a26c9b38-b67b-4b41-b84c-208a4cbf6631.png)
+
 Al terminar de enviar las facturas del mes a la DIAN, haga click en el botón de **Arreglar facturas con recibo**, (esta función sirve para cuando han sido creados los recibos antes de las facturas, poder eliminar los recibos y en caso de tener fecha de pago asignarlo a la factura 
 correspondiente).
 
