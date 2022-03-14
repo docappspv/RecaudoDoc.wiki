@@ -6,4 +6,4 @@ Tenga en cuenta que:<br>
 * **Vacío**: El recibo es visible en Agenda Virtual.
 * **0**: El recibo no es visible en Agenda Virtual.
 * **1**: El recibo sale en Agenda Virtual, independientemente la condición
-* **2**: Lo coloca el sistema cuando computa si no puede mostrar el recibo en Agenda.
+* **2**: Lo asigna  el sistema cuando computa si no puede mostrar el recibo en Agenda.
