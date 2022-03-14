@@ -2,7 +2,7 @@ Los recibos del estudiante cuentan con una propiedad llamada **Agenda Visible**,
 
 ![image](https://user-images.githubusercontent.com/58488533/157966821-1776a185-fa80-4b6b-9fb0-8a04c4366394.png)
 
-Las opciones que puede tener este campo son:<br>
+Tenga en cuenta que:<br>
 * **Vacío**: El recibo es visible en Agenda Virtual.
 * **0**: El recibo no es visible en Agenda Virtual.
 * **1**: El recibo sale en Agenda Virtual, independientemente la condición
